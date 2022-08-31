@@ -1,0 +1,1 @@
+RealTalkDiscordBot is a discord bot to record real talk statements.
